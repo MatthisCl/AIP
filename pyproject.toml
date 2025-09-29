@@ -1,0 +1,37 @@
+[project]
+name = "aip-modelling"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "auditory_model", # local dependency
+    "beautifulsoup4>=4.13.4",
+    "fastmcp>=2.5.2",
+    "librosa>=0.11.0",
+    "matplotlib>=3.10.1",
+    "numpy>=2.2.5",
+    "pydantic>=2.11.5",
+    "requests>=2.32.3",
+    "scipy>=1.15.2",
+    "soundfile>=0.13.1",
+    "tones>=1.2.0",
+    "gammatone>=1.0.3",
+    "pytest-xdist>=3.7.0",
+    "ipykernel>=6.29.5",
+    "tqdm>=4.67.1",
+    "seaborn>=0.13.2",
+]
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.2.0",
+    "ruff>=0.11.7",
+    "pytest>8.0.0",
+]
+
+[tool.uv.workspace]
+members = ["auditory_model"]
+
+[tool.uv.sources]
+auditory_model = { workspace = true }
